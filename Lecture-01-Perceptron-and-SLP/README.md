@@ -4,13 +4,15 @@
 
 **Author:** Hafiz Muhammad Arham Baig · [LinkedIn](https://www.linkedin.com/in/hafiz-arham/) · [GitHub](https://github.com/Arham786Pk)
 
-📘 **[Open the lecture notes (PDF, 33 pages)](Notes/Lecture_1_Notes.pdf)** · 💻 **[Code](Code)** · ⬅️ **[All lectures](../README.md)**
+📘 **[Open the lecture notes (PDF, 33 pages)](Notes/Lecture_1_Notes.pdf)** · ⬇️ **[Download PDF](https://github.com/Arham786Pk/Learn-AI-with-Arham/raw/main/Lecture-01-Perceptron-and-SLP/Notes/Lecture_1_Notes.pdf)** · 💻 **[Code](Code)** · ⬅️ **[All lectures and the full journey](../README.md)**
 
 ---
 
 This lecture starts from zero. We build one artificial neuron, teach it to learn from its mistakes, look at what it learned as a straight line, prove exactly where it fails, and then put several neurons side by side to classify real flowers. Everything is calculated by hand first and then written in plain Python and NumPy, without any machine learning library.
 
 **Prerequisites:** basic school maths (multiply, add, straight lines) and a little Python.
+
+**Where this lecture sits in the journey:** this is Stage 1 of [Learn AI with Arham](../README.md#the-journey-what-we-will-learn), the foundation for everything that follows: the Multi-Layer Perceptron, backpropagation, CNNs, LSTMs and Transformers all start from the neuron built here.
 
 ## What this lecture covers
 
